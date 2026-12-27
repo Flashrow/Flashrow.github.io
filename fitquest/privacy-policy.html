@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Polityka Prywatności / Privacy Policy — FitQuest</title>
+  <style>
+    :root {
+      --canvas: #FAF7F2;
+      --surface: #FFFFFF;
+      --border: #E8E1D5;
+      --text: #1B2430;
+      --muted: #5A6577;
+      --primary: #0F9D68;
+      --gold-bg: #FEF6E4;
+      --gold-text: #8A5400;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--canvas);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px 64px;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .badge {
+      background: var(--gold-bg);
+      color: var(--gold-text);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid #F3DCAA;
+    }
+    h1 { margin: 0; font-size: 26px; letter-spacing: -0.02em; }
+    .lang-toggle { display: flex; gap: 8px; }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: 0 8px 24px rgba(27, 36, 48, 0.05);
+    }
+    h2 {
+      margin-top: 26px;
+      margin-bottom: 10px;
+      font-size: 18px;
+      color: var(--text);
+    }
+    h2:first-child { margin-top: 0; }
+    p, li { color: var(--muted); font-size: 15px; }
+    strong { color: var(--text); }
+    ul { padding-left: 20px; }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .hidden { display: none; }
+    a { color: var(--primary); font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .back-link { display: inline-block; margin-top: 20px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <h1>FitQuest</h1>
+        <span class="badge">pl.zmifas.fitquest</span>
+      </div>
+      <div class="lang-toggle">
+        <button class="lang-btn active" id="btn-pl" onclick="setLang('pl')">Polski</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <main class="card">
+      <section id="content-pl">
+        <div class="meta">
+          <strong>Polityka Prywatności FitQuest</strong> &middot; Aktualizacja: 27 grudnia 2026 &middot; Kontakt: <a href="mailto:xflashrowx@gmail.com">xflashrowx@gmail.com</a>
+        </div>
+
+        <h2>1. Jakie dane przetwarzamy</h2>
+        <p>FitQuest działa w modelu <strong>local-first</strong>. Twoje wpisy zdrowotne oraz postępy w grze przechowywane są domyślnie wyłącznie w lokalnej bazie danych na Twoim telefonie.</p>
+        <ul>
+          <li><strong>Dane wpisane przez użytkownika:</strong> imię bohatera, klasa postaci, płeć, wiek, waga, wzrost, waga docelowa, posiłki (kalorie i makroskładniki) oraz postęp w grze.</li>
+          <li><strong>Google Health Connect (wyłącznie za Twoją zgodą):</strong> kroki, waga, wzrost, spalone kalorie oraz posiłki.</li>
+          <li><strong>Opcjonalne konto chmurowe Firebase:</strong> identyfikator konta (UID) oraz adres e-mail przy logowaniu przez Google lub e-mail.</li>
+          <li><strong>Diagnostyka i reklamy:</strong> raporty awarii (Firebase Crashlytics), podstawowa analityka (Firebase Analytics) oraz identyfikator reklamowy (Google AdMob) zgodnie z wyborem w formularzu RODO (Google UMP).</li>
+        </ul>
+
+        <h2>2. Google Health Connect (Limited Use)</h2>
+        <p>Korzystanie z danych pobranych z Google Health Connect podlega zasadom <strong>Health Connect Permissions Policy</strong>, w tym wymogom <strong>Limited Use</strong>:</p>
+        <ul>
+          <li>Dane służą wyłącznie do działania funkcji aplikacji (wyliczanie zapotrzebowania kalorycznego, wykresy trendów, postępy w zadaniach RPG).</li>
+          <li><strong>Nigdy nie sprzedajemy danych zdrowotnych ani nie przekazujemy ich sieciom reklamowym (w tym Google AdMob).</strong></li>
+          <li>Dostęp możesz cofnąć w dowolnym momencie w ustawieniach Androida lub w aplikacji Health Connect.</li>
+        </ul>
+
+        <h2>3. Reklamy i zgoda RODO (AdMob + UMP)</h2>
+        <p>Aplikacja korzysta z Google AdMob (opcjonalne reklamy wideo z nagrodą oraz reklamy natywne). Użytkownicy z EOG/UK otrzymują formularz zgody Google UMP. Zgody możesz zmienić w każdej chwili w ekranie <strong>Ustawienia &rarr; Prywatność reklam (RODO)</strong>. Dane z Health Connect są w pełni odizolowane od modułu reklamowego.</p>
+
+        <h2>4. Opcjonalna kopia zapasowa w Firebase</h2>
+        <p>Kopia zapasowa jest dobrowolna i trafia do Google Cloud Firestore w regionie europejskim (<code>eur3</code>). Reguły bezpieczeństwa ograniczają dostęp do dokumentu <code>users/{uid}</code> wyłącznie do uwierzytelnionego właściciela konta.</p>
+
+        <h2 id="delete">5. Usuwanie danych i konta (RODO)</h2>
+        <p>Dane lokalne usuniesz odinstalowując aplikację lub czyszcząc pamięć aplikacji w ustawieniach Androida. Aby trwale usunąć konto Firebase oraz kopię zapasową w chmurze Firestore, napisz na adres <a href="mailto:xflashrowx@gmail.com">xflashrowx@gmail.com</a> z tematem „Usunięcie danych FitQuest” (podając adres e-mail użyty przy logowaniu lub identyfikator konta). Wniosek realizujemy w ciągu maksymalnie 14 dni.</p>
+      </section>
+
+      <section id="content-en" class="hidden">
+        <div class="meta">
+          <strong>FitQuest Privacy Policy</strong> &middot; Updated: December 27, 2026 &middot; Contact: <a href="mailto:xflashrowx@gmail.com">xflashrowx@gmail.com</a>
+        </div>
+
+        <h2>1. Data We Process</h2>
+        <p>FitQuest is built <strong>local-first</strong>. Your health metrics and RPG progress are stored strictly on your device by default.</p>
+        <ul>
+          <li><strong>User-entered data:</strong> hero name, class, gender, age, weight, height, target weight, logged meals (calories and macros), and game progress.</li>
+          <li><strong>Google Health Connect (only with explicit consent):</strong> steps, weight, height, burned calories, and nutrition entries.</li>
+          <li><strong>Optional Firebase cloud account:</strong> Firebase Auth UID and email address (if signing in with Google or email).</li>
+          <li><strong>Diagnostics and advertising:</strong> crash reports (Firebase Crashlytics), basic usage analytics (Firebase Analytics), and advertising ID (Google AdMob) governed by your Google UMP GDPR consent choice.</li>
+        </ul>
+
+        <h2>2. Google Health Connect (Limited Use)</h2>
+        <p>Use of information received from Google Health Connect adheres to the <strong>Health Connect Permissions Policy</strong>, including the <strong>Limited Use</strong> requirements:</p>
+        <ul>
+          <li>Data is used exclusively for visible user-facing features (calorie budget calculation, trend charts, and RPG quest progression).</li>
+          <li><strong>We never sell health data and never share Health Connect data with advertising networks (including Google AdMob).</strong></li>
+          <li>Permissions can be revoked at any time in Android settings or the Health Connect app.</li>
+        </ul>
+
+        <h2>3. Advertising &amp; GDPR Consent (AdMob + UMP)</h2>
+        <p>FitQuest displays optional rewarded ads and native ads via Google AdMob. Users in the EEA/UK are shown the Google UMP consent form on first launch and can update consent anytime under <strong>Settings &rarr; Ad Privacy (GDPR)</strong>. Health Connect data is never passed to AdMob.</p>
+
+        <h2>4. Optional Firebase Cloud Backup</h2>
+        <p>Cloud backup is optional and stored in Google Cloud Firestore in Europe (<code>eur3</code>), restricted strictly to the authenticated account owner (<code>users/{uid}</code>).</p>
+
+        <h2>5. Data &amp; Account Deletion</h2>
+        <p>Uninstalling the app removes local data. To request permanent deletion of your Firebase account and cloud backup snapshot, email <a href="mailto:xflashrowx@gmail.com">xflashrowx@gmail.com</a> with the subject "FitQuest Data Deletion" (including your sign-in email or account ID). Requests are fulfilled within 14 days.</p>
+      </section>
+    </main>
+
+    <a class="back-link" href="/">&larr; Flashrow</a>
+  </div>
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-pl').classList.toggle('hidden', lang !== 'pl');
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-pl').classList.toggle('active', lang === 'pl');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
